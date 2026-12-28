@@ -1,0 +1,21 @@
+{
+  "name": "carcheck-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CarCheck - Global Used Car Risk Analysis & Buyer Negotiation App (US VIN & UK MOT)",
+  "workspaces": [
+    "packages/*",
+    "backend",
+    "mobile"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:mobile": "npm --workspace=mobile run start",
+    "dev:web": "npm --workspace=mobile run web",
+    "build:shared": "npm --workspace=@carcheck/shared run build",
+    "build:backend": "npm --workspace=backend run build",
+    "build": "npm run build:shared && npm run build:backend",
+    "test": "npm --workspace=backend run test",
+    "typecheck": "npm --workspace=@carcheck/shared run typecheck && npm --workspace=backend run typecheck && npm --workspace=mobile run typecheck"
+  }
+}

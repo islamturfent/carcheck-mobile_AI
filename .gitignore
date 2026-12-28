@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.expo/
+.env
+*.sqlite
+*.db
+backend/data/*.sqlite
+backend/data/*.json
+.DS_Store
+*.log
+coverage/

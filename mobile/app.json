@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "CarCheck: UK MOT & US VIN Risk",
+    "slug": "carcheck-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B1120",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.carcheck.app",
+      "infoPlist": {
+        "NSUserTrackingUsageDescription": "This allows CarCheck to show relevant automotive and insurance offers while keeping free vehicle lookups available.",
+        "NSCameraUsageDescription": "CarCheck uses the camera to scan vehicle VIN barcodes, door-jamb stickers, and UK license plates faster."
+      }
+    },
+    "android": {
+      "package": "com.carcheck.app",
+      "permissions": ["CAMERA"],
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1120"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow CarCheck to scan VIN stickers and license plates with your camera."
+        }
+      ],
+      [
+        "expo-tracking-transparency",
+        {
+          "userTrackingPermission": "Allow CarCheck to deliver relevant automotive and insurance offers while keeping free lookups available."
+        }
+      ],
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+          "iosAppId": "ca-app-pub-3940256099942544~1458002511",
+          "userTrackingUsageDescription": "This identifier will be used to deliver relevant automotive ads to you."
+        }
+      ]
+    ]
+  }
+}
